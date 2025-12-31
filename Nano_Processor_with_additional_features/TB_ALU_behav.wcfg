@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="TB_Nanoprocessor_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="TB_Nanoprocessor" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="1000000001fs"></ZoomEndTime>
+      <Cursor1Time time="200000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="144"></NameColumnWidth>
+      <ValueColumnWidth column_width="78"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="23" />
+   <wvobject fp_name="/TB_Nanoprocessor/Clk" type="logic">
+      <obj_property name="ElementShortName">Clk</obj_property>
+      <obj_property name="ObjectShortName">Clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/Reset" type="logic">
+      <obj_property name="ElementShortName">Reset</obj_property>
+      <obj_property name="ObjectShortName">Reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/Display_tb" type="array">
+      <obj_property name="ElementShortName">Display_tb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Display_tb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/Zero_Flag_tb" type="logic">
+      <obj_property name="ElementShortName">Zero_Flag_tb</obj_property>
+      <obj_property name="ObjectShortName">Zero_Flag_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/Overflow_Flag_tb" type="logic">
+      <obj_property name="ElementShortName">Overflow_Flag_tb</obj_property>
+      <obj_property name="ObjectShortName">Overflow_Flag_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/Negative_Flag_tb" type="logic">
+      <obj_property name="ElementShortName">Negative_Flag_tb</obj_property>
+      <obj_property name="ObjectShortName">Negative_Flag_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/Equal_tb" type="logic">
+      <obj_property name="ElementShortName">Equal_tb</obj_property>
+      <obj_property name="ObjectShortName">Equal_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/Greater_tb" type="logic">
+      <obj_property name="ElementShortName">Greater_tb</obj_property>
+      <obj_property name="ObjectShortName">Greater_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/Lesser_tb" type="logic">
+      <obj_property name="ElementShortName">Lesser_tb</obj_property>
+      <obj_property name="ObjectShortName">Lesser_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/clk_period" type="other">
+      <obj_property name="ElementShortName">clk_period</obj_property>
+      <obj_property name="ObjectShortName">clk_period</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/RegSel" type="array">
+      <obj_property name="ElementShortName">RegSel[2:0]</obj_property>
+      <obj_property name="ObjectShortName">RegSel[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/Clk" type="logic">
+      <obj_property name="ElementShortName">Clk</obj_property>
+      <obj_property name="ObjectShortName">Clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/Reset" type="logic">
+      <obj_property name="ElementShortName">Reset</obj_property>
+      <obj_property name="ObjectShortName">Reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/Data_IN" type="array">
+      <obj_property name="ElementShortName">Data_IN[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Data_IN[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/Data_Bus_0" type="array">
+      <obj_property name="ElementShortName">Data_Bus_0[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Data_Bus_0[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/Data_Bus_1" type="array">
+      <obj_property name="ElementShortName">Data_Bus_1[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Data_Bus_1[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/Data_Bus_2" type="array">
+      <obj_property name="ElementShortName">Data_Bus_2[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Data_Bus_2[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/Data_Bus_3" type="array">
+      <obj_property name="ElementShortName">Data_Bus_3[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Data_Bus_3[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/Data_Bus_4" type="array">
+      <obj_property name="ElementShortName">Data_Bus_4[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Data_Bus_4[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/Data_Bus_5" type="array">
+      <obj_property name="ElementShortName">Data_Bus_5[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Data_Bus_5[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/Data_Bus_6" type="array">
+      <obj_property name="ElementShortName">Data_Bus_6[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Data_Bus_6[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/Data_Bus_7" type="array">
+      <obj_property name="ElementShortName">Data_Bus_7[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Data_Bus_7[3:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_Nanoprocessor/UUT/Register_Bank/regsel_signal" type="array">
+      <obj_property name="ElementShortName">regsel_signal[7:0]</obj_property>
+      <obj_property name="ObjectShortName">regsel_signal[7:0]</obj_property>
+   </wvobject>
+</wave_config>

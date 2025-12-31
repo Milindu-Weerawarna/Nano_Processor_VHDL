@@ -1,0 +1,1 @@
+-wto "f7d2b3a054f0487ea4f71c0277a18a45" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "TB_Nanoprocessor_behav" "xil_defaultlib.TB_Nanoprocessor" -log "elaborate.log" 

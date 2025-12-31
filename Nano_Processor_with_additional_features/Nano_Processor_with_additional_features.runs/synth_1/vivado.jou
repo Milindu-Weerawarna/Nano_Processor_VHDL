@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Tue Jun  3 09:28:24 2025
+# Process ID: 25744
+# Current directory: D:/test/Nano_Processor_with_additional_features/Nano_Processor_with_additional_features.runs/synth_1
+# Command line: vivado.exe -log MAIN.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source MAIN.tcl
+# Log file: D:/test/Nano_Processor_with_additional_features/Nano_Processor_with_additional_features.runs/synth_1/MAIN.vds
+# Journal file: D:/test/Nano_Processor_with_additional_features/Nano_Processor_with_additional_features.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source MAIN.tcl -notrace

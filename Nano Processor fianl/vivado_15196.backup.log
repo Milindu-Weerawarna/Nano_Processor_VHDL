@@ -1,0 +1,22 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Mon Jun  2 19:11:06 2025
+# Process ID: 15196
+# Current directory: D:/test/Nano Processor fianl
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent32728 D:\test\Nano Processor fianl\Nano Processor fianl.xpr
+# Log file: D:/test/Nano Processor fianl/vivado.log
+# Journal file: D:/test/Nano Processor fianl\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {D:/test/Nano Processor fianl/Nano Processor fianl.xpr}
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/vivado/Vivado/2018.2/data/ip'.
+open_project: Time (s): cpu = 00:00:25 ; elapsed = 00:00:21 . Memory (MB): peak = 918.813 ; gain = 137.742
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Jun  2 23:37:51 2025...

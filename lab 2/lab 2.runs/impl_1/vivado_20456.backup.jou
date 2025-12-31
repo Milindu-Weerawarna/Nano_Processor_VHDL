@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Tue Feb 25 09:41:00 2025
+# Process ID: 20456
+# Current directory: D:/test/vivado/lab 2/lab 2.runs/impl_1
+# Command line: vivado.exe -log circuit2.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source circuit2.tcl -notrace
+# Log file: D:/test/vivado/lab 2/lab 2.runs/impl_1/circuit2.vdi
+# Journal file: D:/test/vivado/lab 2/lab 2.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source circuit2.tcl -notrace

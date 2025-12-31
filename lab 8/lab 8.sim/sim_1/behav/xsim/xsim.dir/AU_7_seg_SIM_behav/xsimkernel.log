@@ -1,0 +1,7 @@
+Running: xsim.dir/AU_7_seg_SIM_behav/xsimk.exe -simmode gui -wdb AU_7_seg_SIM_behav.wdb -simrunnum 0 -socket 50623
+Design successfully loaded
+Design Loading Memory Usage: 6876 KB (Peak: 6876 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 7464 KB (Peak: 7464 KB)
+Simulation CPU Usage: 61 ms

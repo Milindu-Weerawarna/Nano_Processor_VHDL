@@ -1,0 +1,1 @@
+-wto "2fa0ec53899e4330a8a0df4108394c48" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "RCA_4_behav" "xil_defaultlib.RCA_4" -log "elaborate.log" 

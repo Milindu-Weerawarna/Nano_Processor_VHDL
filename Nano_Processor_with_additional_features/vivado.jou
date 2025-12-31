@@ -1,0 +1,91 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Tue Jun  3 09:27:10 2025
+# Process ID: 27324
+# Current directory: D:/test/Nano_Processor_with_additional_features
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent25108 D:\test\Nano_Processor_with_additional_features\Nano_Processor_with_additional_features.xpr
+# Log file: D:/test/Nano_Processor_with_additional_features/vivado.log
+# Journal file: D:/test/Nano_Processor_with_additional_features\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/test/Nano_Processor_with_additional_features/Nano_Processor_with_additional_features.xpr
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+wait_on_run synth_1
+launch_runs impl_1 -jobs 8
+wait_on_run impl_1
+open_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+open_hw
+connect_hw_server
+open_hw_target
+set_property PROGRAM.FILE {D:/test/Nano_Processor_with_additional_features/Nano_Processor_with_additional_features.runs/impl_1/MAIN.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/test/Nano_Processor_with_additional_features/Nano_Processor_with_additional_features.runs/impl_1/MAIN.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/test/Nano_Processor_with_additional_features/Nano_Processor_with_additional_features.runs/impl_1/MAIN.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top TB_Nanoprocessor [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+open_wave_config D:/test/Nano_Processor_with_additional_features/TB_ALU_behav.wcfg
+source TB_Nanoprocessor.tcl
+current_wave_config {TB_ALU_behav.wcfg}
+add_wave {{/TB_Nanoprocessor/Clk}} {{/TB_Nanoprocessor/Reset}} {{/TB_Nanoprocessor/Display_tb}} {{/TB_Nanoprocessor/Zero_Flag_tb}} {{/TB_Nanoprocessor/Overflow_Flag_tb}} {{/TB_Nanoprocessor/Negative_Flag_tb}} {{/TB_Nanoprocessor/Equal_tb}} {{/TB_Nanoprocessor/Greater_tb}} {{/TB_Nanoprocessor/Lesser_tb}} {{/TB_Nanoprocessor/clk_period}} 
+save_wave_config {D:/test/Nano_Processor_with_additional_features/TB_ALU_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config D:/test/Nano_Processor_with_additional_features/TB_ALU_behav.wcfg
+source TB_Nanoprocessor.tcl
+current_wave_config {TB_ALU_behav.wcfg}
+add_wave {{/TB_Nanoprocessor/UUT/Register_Bank}} 
+relaunch_sim
+current_wave_config {TB_ALU_behav.wcfg}
+add_wave {{/TB_Nanoprocessor/UUT/Register_Bank}} 
+close_sim
+launch_simulation
+open_wave_config D:/test/Nano_Processor_with_additional_features/TB_ALU_behav.wcfg
+source TB_Nanoprocessor.tcl
+current_wave_config {TB_ALU_behav.wcfg}
+add_wave {{/TB_Nanoprocessor/UUT/Register_Bank}} 
+save_wave_config {D:/test/Nano_Processor_with_additional_features/TB_ALU_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config D:/test/Nano_Processor_with_additional_features/TB_ALU_behav.wcfg
+source TB_Nanoprocessor.tcl
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top TB_Comp_4_bit [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+open_wave_config D:/test/Nano_Processor_with_additional_features/TB_ALU_behav.wcfg
+source TB_Comp_4_bit.tcl
+current_wave_config {TB_ALU_behav.wcfg}
+add_wave {{/TB_Comp_4_bit/num1}} {{/TB_Comp_4_bit/num2}} {{/TB_Comp_4_bit/En}} {{/TB_Comp_4_bit/equal}} {{/TB_Comp_4_bit/greater}} {{/TB_Comp_4_bit/lesser}} 
+save_wave_config {D:/test/Nano_Processor_with_additional_features/TB_ALU_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config D:/test/Nano_Processor_with_additional_features/TB_ALU_behav.wcfg
+source TB_Comp_4_bit.tcl
+close_sim
+save_wave_config {D:/test/Nano_Processor_with_additional_features/TB_ALU_behav.wcfg}
+close_sim

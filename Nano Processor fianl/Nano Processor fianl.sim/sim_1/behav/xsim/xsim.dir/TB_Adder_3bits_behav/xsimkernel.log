@@ -1,0 +1,7 @@
+Running: xsim.dir/TB_Adder_3bits_behav/xsimk.exe -simmode gui -wdb TB_Adder_3bits_behav.wdb -simrunnum 0 -socket 65159
+Design successfully loaded
+Design Loading Memory Usage: 6004 KB (Peak: 6004 KB)
+Design Loading CPU Usage: 30 ms
+Simulation completed
+Simulation Memory Usage: 6472 KB (Peak: 6472 KB)
+Simulation CPU Usage: 30 ms

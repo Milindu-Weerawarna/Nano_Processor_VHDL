@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Nano Processor fianl.srcs/sources_1/imports/new/Program_Counter_3_bits.vhd" \
+"../../../../Nano Processor fianl.srcs/sim_1/new/TB_Program_Counter.vhd" \
+
+# Do not sort compile order
+nosort

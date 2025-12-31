@@ -1,0 +1,22 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Tue Jun  3 07:58:55 2025
+# Process ID: 18656
+# Current directory: D:/test/Nano_Processor_with_additional_features
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent15728 D:\test\Nano_Processor_with_additional_features\Nano_Processor_with_additional_features.xpr
+# Log file: D:/test/Nano_Processor_with_additional_features/vivado.log
+# Journal file: D:/test/Nano_Processor_with_additional_features\vivado.jou
+#-----------------------------------------------------------
+start_guioopen_project D:/test/Nano_Processor_with_additional_features/Nano_Processor_with_additional_features.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/DELL/Desktop/Nano_Processor_with_additional_features' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/vivado/Vivado/2018.2/data/ip'.
+open_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:11 . Memory (MB): peak = 902.160 ; gain = 161.363
+update_compile_order -fileset sources_1exit
+INFO: [Common 17-206] Exiting Vivado at Tue Jun  3 08:49:04 2025...
+

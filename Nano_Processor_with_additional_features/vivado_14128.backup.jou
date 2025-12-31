@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Mon Jun  2 19:11:11 2025
+# Process ID: 14128
+# Current directory: D:/test/Nano_Processor_with_additional_features
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent24228 D:\test\Nano_Processor_with_additional_features\Nano_Processor_with_additional_features.xpr
+# Log file: D:/test/Nano_Processor_with_additional_features/vivado.log
+# Journal file: D:/test/Nano_Processor_with_additional_features\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/test/Nano_Processor_with_additional_features/Nano_Processor_with_additional_features.xpr
+update_compile_order -fileset sources_1

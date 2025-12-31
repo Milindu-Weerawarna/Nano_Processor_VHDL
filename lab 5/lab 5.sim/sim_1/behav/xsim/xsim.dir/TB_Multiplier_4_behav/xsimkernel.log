@@ -1,0 +1,7 @@
+Running: xsim.dir/TB_Multiplier_4_behav/xsimk.exe -simmode gui -wdb TB_Multiplier_4_behav.wdb -simrunnum 0 -socket 60544
+Design successfully loaded
+Design Loading Memory Usage: 7392 KB (Peak: 7392 KB)
+Design Loading CPU Usage: 0 ms
+Simulation completed
+Simulation Memory Usage: 7972 KB (Peak: 7972 KB)
+Simulation CPU Usage: 15 ms

@@ -1,0 +1,1 @@
+-wto "86969b4257354b508f7c374be91e207e" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "Counter_sim_behav" "xil_defaultlib.Counter_sim" -log "elaborate.log" 
